@@ -3508,7 +3508,7 @@ email=aritak@jupiter.ocn.ne.jp
 donate=69
 date_donate=2025-08-03
 scadenza=unlimited
-cambio_key=2
+cambio_key=3
 extra_kernel=
 scad_extra_kernel=
 extra_system=
@@ -3516,6 +3516,7 @@ scad_extra_system=
 aritak-dmi=41683855b8e62771c9711260eb400f7432727531
 aritak-hsh=3daae49497aa6424db418ca33542bfa1eba1fa21
 aritak-hsh=31064b9890077846e580a674bbaa49bbab27c40b
+aritak-hsh=0364392ad4aff5eee17965645767ee8cd5c8ff48
 ################################################################################
 username=kyounghlee
 email=kyounghlee@gmail.com
